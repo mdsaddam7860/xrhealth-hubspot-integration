@@ -76,7 +76,10 @@ The `TokenManager` prevents API failures by:
 | Completion Status | `sync_completed` | N/A (Filter) |
 
 ---
-**Author:** Hasan Ashab  
-**Role:** DevOps & Cloud Engineer  
+**Author:** Mohammad Saddam
+**Role:** Integration & Backend developer
 **Version:** 1.0.0  
 **Last Updated:** March 2026
+
+## 🔗 Repository
+**GitHub:** [https://github.com/mdsaddam7860/xrhealth-hubspot-integration](https://github.com/mdsaddam7860/xrhealth-hubspot-integration.git)

@@ -101,5 +101,12 @@ npm start
 ### 🛡️ Error Handling
 The service implements a Fire-and-Forget async initialization strategy. If a critical component (like AWS Secrets or HubSpot Client) fails to initialize, the system logs a critical error but attempts to remain operational for other healthy modules.
 
-### 👨‍💻 Author
-#### Mohammad Saddam
+---
+
+## 👨‍💻 Author
+**Mohammad Saddam**
+*Integration & Backend Engineer*
+
+* **Portfolio:** [mohammad-saddam.vercel.app]()
+* **GitHub:** [@mdsaddam7860](https://github.com/mdsaddam7860/xrhealth-hubspot-integration.git)
+* **Expertise:** Node.js • API Architecture • AWS Cloud • Automation

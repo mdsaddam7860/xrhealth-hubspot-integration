@@ -1,13 +1,25 @@
 {
-  "name": "nikohealth",
+  "name": "xrhealth-hubspot-integration",
   "version": "1.0.0",
-  "description": "Sync Hubspot contacts, hardware orders to niko health contacts and orders",
-  "main": "niko_health.js",
+  "description": "High-reliability middleware for synchronizing HubSpot contacts and patient data with NikoHealth.",
+  "main": "src/index.js",
   "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "start": "node src/niko_health.js",
     "build": "echo 'No build step required for Node.js backend'"
   },
+  "keywords": [
+    "hubspot",
+    "nikohealth",
+    "crm",
+    "integration",
+    "automation",
+    "aws-secrets",
+    "nodejs"
+  ],
   "author": "Mohammad Saddam",
   "license": "MIT",
   "dependencies": {
